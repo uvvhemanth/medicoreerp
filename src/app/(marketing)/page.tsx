@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGES } from "@/lib/seo";
+import { DEFAULT_OG_IMAGES, faqJsonLd } from "@/lib/seo";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Section, SectionHeading, CTABand, Reveal } from "@/components/marketing/blocks";
+import { Section, SectionHeading, CTABand, Reveal, FAQ } from "@/components/marketing/blocks";
+import { JsonLd } from "@/components/marketing/json-ld";
 import { HisDashboard } from "@/components/marketing/his-dashboard";
 import { WhatsAppIcon } from "@/components/marketing/whatsapp-fab";
 import { WHATSAPP_URL } from "@/lib/content/contact";
 import { PATIENT_JOURNEY } from "@/lib/content/dashboard";
-import { HOME_STATS, PRODUCT_DOMAINS, STANDARD_BADGES, MAIN_FEATURES } from "@/lib/content/marketing";
+import { HOME_FAQS, HOME_STATS, PRODUCT_DOMAINS, STANDARD_BADGES, MAIN_FEATURES } from "@/lib/content/marketing";
 import {
   Sparkles, Zap, Network, ArrowRight,
   Stethoscope, Building2, CheckCircle2, Receipt, Users,
@@ -18,13 +19,13 @@ export const metadata: Metadata = {
     absolute: "MedicoreERP | Best Hospital Management System in Hyderabad",
   },
   description:
-    "MedicoreERP is a hospital management system in Hyderabad for EMR, OPD, IPD, billing, pharmacy, laboratory, radiology and inventory, all in one platform.",
+    "Hospital management system in Hyderabad for EMR, OPD, IPD, billing, pharmacy, lab and inventory. Clinics go live in weeks. Book a free demo.",
   alternates: { canonical: "/" },
   openGraph: {
     images: DEFAULT_OG_IMAGES,
     title: "MedicoreERP | Best Hospital Management System in Hyderabad",
     description:
-      "MedicoreERP is a hospital management system in Hyderabad for EMR, OPD, IPD, billing, pharmacy, laboratory, radiology and inventory, all in one platform.",
+      "Hospital management system in Hyderabad for EMR, OPD, IPD, billing, pharmacy, lab and inventory. Clinics go live in weeks. Book a free demo.",
   },
 };
 
@@ -79,6 +80,7 @@ const PERSONAS = [
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={faqJsonLd(HOME_FAQS)} />
       {/* HERO — reference layout: copy left + HIS dashboard right */}
       <section className="relative overflow-hidden border-b bg-aurora">
         <div className="bg-grid pointer-events-none absolute inset-0 opacity-60" />
@@ -359,6 +361,17 @@ export default function HomePage() {
             <Link href="/demo">Talk to sales <ArrowRight className="h-4 w-4" /></Link>
           </Button>
         </div>
+      </Section>
+
+      <Section muted>
+        <SectionHeading
+          center
+          eyebrow="Questions hospitals ask"
+          title="Hospital management software, explained"
+          subtitle="Short answers before you book a demo with the Hyderabad team."
+          className="mb-10"
+        />
+        <FAQ items={HOME_FAQS} />
       </Section>
 
       <CTABand />

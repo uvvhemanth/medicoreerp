@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     template: "%s | MedicoreERP",
   },
   description:
-    "Looking for the best Hospital Management System in Hyderabad? MedicoreERP simplifies EMR, OPD, IPD, billing, pharmacy, laboratory, radiology, inventory and complete hospital operations.",
+    "Hospital management system in Hyderabad for EMR, OPD, IPD, billing, pharmacy, lab and inventory. Clinics go live in weeks. Book a free demo.",
   keywords: [
     "best hospital management system in Hyderabad",
     "hospital management system Hyderabad",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "MedicoreERP | Best Hospital Management System in Hyderabad",
     description:
-      "Looking for the best Hospital Management System in Hyderabad? MedicoreERP simplifies EMR, OPD, IPD, billing, pharmacy, laboratory, radiology, inventory and complete hospital operations.",
+      "Hospital management system in Hyderabad for EMR, OPD, IPD, billing, pharmacy, lab and inventory. Clinics go live in weeks. Book a free demo.",
     type: "website",
     url: SITE_URL,
     siteName: "MedicoreERP",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "MedicoreERP | Best Hospital Management System in Hyderabad",
     description:
-      "Looking for the best Hospital Management System in Hyderabad? MedicoreERP simplifies EMR, OPD, IPD, billing, pharmacy, laboratory, radiology, inventory and complete hospital operations.",
+      "Hospital management system in Hyderabad for EMR, OPD, IPD, billing, pharmacy, lab and inventory. Clinics go live in weeks. Book a free demo.",
   },
   robots: { index: true, follow: true },
   // Google Search Console is verified by public/googlea42bc3bc7d85ea98.html; the meta tag

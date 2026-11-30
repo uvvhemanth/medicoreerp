@@ -250,25 +250,30 @@ export const PRODUCT_DOMAINS: ProductDomain[] = [
     ],
     faqs: [
       {
-        q: "What is Electronic Medical Records software?",
-        a: "EMR software digitally stores and manages patient clinical information such as diagnoses, prescriptions, consultation notes, treatment history, and investigation results.",
+        q: "What is hospital EMR software?",
+        a: "Hospital EMR software stores diagnoses, prescriptions, clinical notes, allergies and investigation results in one electronic record so doctors in India can work without paper charts.",
       },
       {
-        q: "Can doctors access previous patient history?",
-        a: "Yes. Authorized clinicians can review available previous medical information within the patient's digital record.",
+        q: "Is MedicoreERP EMR suitable for hospitals in Hyderabad?",
+        a: "Yes. MedicoreERP is built in Hyderabad and used as hospital EMR software for OPD and IPD, with lab and radiology results on the same patient record.",
       },
       {
-        q: "Can EMR connect with laboratory and radiology workflows?",
-        a: "A connected EMR can associate laboratory results and radiology reports with the patient's clinical record.",
+        q: "Can doctors see previous patient history in the EMR?",
+        a: "Authorized clinicians open past visits, medicines, reports and notes from one screen instead of pulling files from storage.",
       },
       {
-        q: "What is the difference between paper records and EMR?",
-        a: "Paper records require physical storage and manual retrieval, while EMR provides structured digital access to patient information for authorized healthcare users.",
+        q: "Does EMR connect with laboratory and radiology?",
+        a: "Yes. Orders go to lab and imaging worklists, and approved reports return to the same EMR record without retyping.",
+      },
+      {
+        q: "How do we see MedicoreERP EMR before buying?",
+        a: "Book a free demo. We walk through OPD notes, e-prescriptions and reports on a sample hospital record, usually in a 30-minute call.",
       },
     ],
     seo: {
-      title: "EMR Software India: Electronic Medical Records | MedicoreERP",
-      description: "Manage patient history, diagnoses, prescriptions, clinical notes and reports digitally with MedicoreERP Electronic Medical Records Software.",
+      title: "Hospital EMR Software in India | MedicoreERP",
+      description:
+        "Hospital EMR for India: history, e-prescriptions, notes and reports in one record. Built in Hyderabad. Book a free demo.",
       keywords: [
         "Electronic Medical Records Software",
         "EMR software",
@@ -476,8 +481,9 @@ export const PRODUCT_DOMAINS: ProductDomain[] = [
       },
     ],
     seo: {
-      title: "Patient Reminder Software for Hospitals | MedicoreERP",
-      description: "Automate patient appointment, follow-up and recall reminders through SMS and WhatsApp with MedicoreERP Patient Reminder Software.",
+      title: "Hospital SMS & WhatsApp Reminders | MedicoreERP",
+      description:
+        "Cut no-shows with appointment and follow-up reminders on SMS and WhatsApp. Hospital reminder software from Hyderabad. Book a free demo.",
       keywords: [
         "Patient Reminder Software",
         "Appointment reminder system",
@@ -527,24 +533,29 @@ export const PRODUCT_DOMAINS: ProductDomain[] = [
     faqs: [
       {
         q: "What is patient registration software?",
-        a: "Patient registration software helps healthcare organizations capture and manage patient demographic, contact, identity, and registration information digitally.",
+        a: "Patient registration software captures name, phone, ID and payer details once, issues a UHID, and reuses that profile for OPD, IPD, lab and billing.",
       },
       {
-        q: "Can returning patients be identified quickly?",
-        a: "Yes. Existing patient profiles can be searched and retrieved to reduce unnecessary re-registration.",
+        q: "Can returning patients be found by phone number?",
+        a: "Yes. Front desk search by phone, UHID or name so returning patients are not registered twice.",
       },
       {
-        q: "Can documents be stored with a patient profile?",
-        a: "Relevant patient documents can be associated with the appropriate digital patient record.",
+        q: "Does MedicoreERP support ABHA at registration?",
+        a: "ABHA can be linked on the patient profile so records and consents stay with the same UHID.",
       },
       {
-        q: "How does digital registration improve patient experience?",
-        a: "It can reduce repetitive paperwork and help front-desk teams complete registration more efficiently.",
+        q: "Can ID proofs and documents be stored on the profile?",
+        a: "Yes. ID proofs, referrals and consent forms attach to the digital patient record instead of a paper file.",
+      },
+      {
+        q: "How do we see patient registration in a demo?",
+        a: "Book a free demo. We walk through a new registration, a return-patient search and check-in on a sample hospital.",
       },
     ],
     seo: {
-      title: "Patient Registration & Access Software | MedicoreERP",
-      description: "Simplify patient registration, digital profiles, check-in and front-desk workflows with MedicoreERP Patient Access Software.",
+      title: "Patient Registration Software India | MedicoreERP",
+      description:
+        "Register patients once with UHID or ABHA, find return visits by phone, and speed up front-desk check-in. Book a free hospital demo.",
       keywords: [
         "Patient Registration Software",
         "Patient access software",
@@ -955,25 +966,30 @@ export const PRODUCT_DOMAINS: ProductDomain[] = [
     ],
     faqs: [
       {
-        q: "What is hospital inventory management software?",
-        a: "It helps hospitals manage inventory, medical supplies, stock levels, purchasing, suppliers, consumption, and stock movement.",
+        q: "What is healthcare supply chain software?",
+        a: "Healthcare supply chain software tracks hospital inventory, medical supplies, purchase orders, suppliers, stock transfers and consumption so pharmacy and stores stay in one system.",
       },
       {
-        q: "Can inventory be viewed by department?",
-        a: "Yes. Inventory can be organized according to departments, stores, warehouses, or locations.",
+        q: "Can inventory be viewed by department or store?",
+        a: "Yes. Stock can be split by central store, pharmacy, OT, lab and wards, with transfers between locations.",
       },
       {
-        q: "Can low-stock items be identified automatically?",
-        a: "Configured reorder levels can help identify inventory items that require replenishment.",
+        q: "Does it alert when stock is low?",
+        a: "Yes. Reorder levels flag items that need purchase before a stock-out, including batch and expiry tracking.",
       },
       {
-        q: "Can multiple facilities manage inventory centrally?",
-        a: "Multi-location workflows can provide centralized visibility across supported hospital locations or stores.",
+        q: "Can multiple hospital locations share inventory?",
+        a: "Yes. Multi-location hospitals can see stock across stores from one dashboard instead of separate Excel sheets.",
+      },
+      {
+        q: "How do we evaluate MedicoreERP supply chain?",
+        a: "Book a free demo. We show procurement, store issues and reorder alerts on sample hospital inventory data.",
       },
     ],
     seo: {
-      title: "Hospital Supply Chain & Inventory Software | MedicoreERP",
-      description: "Manage hospital inventory, suppliers, procurement, stock transfers and reorder levels with MedicoreERP Supply Chain Management Software.",
+      title: "Healthcare Supply Chain Software | MedicoreERP",
+      description:
+        "Healthcare supply chain software for hospitals in India: stores, procurement, reorder alerts and transfers. Book a free demo in Hyderabad.",
       keywords: [
         "Hospital Inventory Management Software",
         "Healthcare supply chain software",
@@ -2114,9 +2130,9 @@ export const ENTERPRISE_LANDING = {
 
 export const GOVERNMENT_PAYER_LANDING = {
   seo: {
-    title: "Healthcare Payer Management Software | MedicoreERP",
+    title: "Hospital TPA & Insurance Claims Software | MedicoreERP",
     description:
-      "Manage eligibility, pre-authorizations, insurance, TPA claims, settlements and government healthcare workflows with MedicoreERP.",
+      "Hospital TPA, insurance and government scheme software: eligibility, pre-auth, claims and settlements in one workflow. Book a free demo.",
     keywords: [
       "Healthcare Payer Management Software",
       "Government healthcare software",
@@ -2319,7 +2335,11 @@ export const GOVERNMENT_PAYER_LANDING = {
     },
     {
       q: "Can MedicoreERP work with multiple insurers and TPAs?",
-      a: "Yes. MedicoreERP can support healthcare organizations that work with multiple payer organizations.",
+      a: "Yes. Hospitals can run eligibility, pre-auth and claims for multiple insurers, TPAs and government schemes from one workflow.",
+    },
+    {
+      q: "How do we see TPA and claims in a demo?",
+      a: "Book a free demo. We walk through eligibility, pre-authorization and a sample claim file for an Indian hospital.",
     },
     {
       q: "Can MedicoreERP track pending claims?",
@@ -3072,6 +3092,25 @@ export const HOME_STATS = [
   { value: "OPD + IPD", label: "outpatient and inpatient workflows on one platform" },
   { value: "FHIR R4", label: "native APIs, plus HL7 v2, DICOM and ABDM integration" },
   { value: "100% web", label: "browser-based — no software to install for your staff" },
+];
+
+export const HOME_FAQS = [
+  {
+    q: "What is MedicoreERP?",
+    a: "MedicoreERP is hospital management software from Hyderabad for EMR, OPD, IPD, billing, pharmacy, laboratory, radiology and inventory on one platform.",
+  },
+  {
+    q: "Is MedicoreERP a good hospital management system in Hyderabad?",
+    a: "Yes. The product team is based in Madhapur, Hyderabad, and implements HIS for clinics and hospitals across Telangana and India, with demos on phone or WhatsApp.",
+  },
+  {
+    q: "How long does a hospital go live?",
+    a: "Clinics typically go live in 2–3 weeks and hospitals in 6–10 weeks, depending on modules and data migration.",
+  },
+  {
+    q: "How do we book a demo?",
+    a: "Use the demo form on this site or WhatsApp +91 99664 11913. A 30-minute walkthrough covers the modules your hospital needs.",
+  },
 ];
 
 /** Home “Main Features” grid — maps to product pages (reference HIS layout). */

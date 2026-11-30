@@ -17,10 +17,14 @@ import {
   Webhook,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { CTABand, Eyebrow, Reveal, Section, SectionHeading } from "@/components/marketing/blocks";
+import { CTABand, Eyebrow, FAQ, Reveal, Section, SectionHeading } from "@/components/marketing/blocks";
+import { JsonLd } from "@/components/marketing/json-ld";
+import { faqJsonLd } from "@/lib/seo";
 
 type IntegrationPage = {
   title: string;
+  /** Visible H1; defaults to title. Use when title includes the brand for search results. */
+  heading?: string;
   eyebrow: string;
   tagline: string;
   intro: string;
@@ -34,14 +38,17 @@ type IntegrationPage = {
   workflow: Array<{ title: string; desc: string }>;
   securityTitle: string;
   securityText: string;
+  faqs?: Array<{ q: string; a: string }>;
 };
 
 const INTEGRATIONS: Record<string, IntegrationPage> = {
   "third-party-api": {
-    title: "Third-party API Integrations",
+    title: "Hospital API Integration Software | MedicoreERP",
+    heading: "Third-party API Integrations",
     eyebrow: "Connected medical ERP",
     tagline: "Connect every clinical, financial, and operational system.",
-    metaDescription: "Connect MedicoreERP to labs, imaging, payment gateways, insurers and ABDM through secure FHIR, HL7, DICOM and REST APIs, OAuth 2.0 and real-time webhooks.",
+    metaDescription:
+      "Connect labs, PACS, payments, ABDM and insurers to your HIS with FHIR, HL7, DICOM and REST APIs. Book a free demo in Hyderabad.",
     intro:
       "MedicoreERP provides secure FHIR, HL7, DICOM, REST API, and webhook connections for laboratories, imaging systems, payment gateways, insurers, ABDM services, and your existing hospital applications.",
     image:
@@ -127,6 +134,24 @@ const INTEGRATIONS: Record<string, IntegrationPage> = {
     securityTitle: "Healthcare data stays controlled",
     securityText:
       "Every integration uses least-privilege access, encrypted transport, tenant isolation, detailed audit trails, and configurable data scopes. No partner receives more patient information than the approved workflow requires.",
+    faqs: [
+      {
+        q: "What hospital systems can MedicoreERP connect to?",
+        a: "Labs, PACS/RIS, payment gateways, insurers, ABDM and existing hospital apps over FHIR, HL7 v2, DICOM, REST APIs and webhooks.",
+      },
+      {
+        q: "Do you support FHIR and HL7?",
+        a: "Yes. Patient, Encounter and Observation are available over FHIR R4, with HL7 v2 for labs and DICOM for imaging.",
+      },
+      {
+        q: "Is the API suitable for a custom hospital portal?",
+        a: "Yes. Partners can use OAuth 2.0 and REST or FHIR to read and write approved scopes instead of building a second database.",
+      },
+      {
+        q: "How do we review the API in a demo?",
+        a: "Book a free demo. We show sandbox credentials, sample FHIR resources and a typical lab or payment webhook.",
+      },
+    ],
   },
   whatsapp: {
     title: "WhatsApp Integration",
@@ -233,7 +258,11 @@ export async function generateMetadata({
   const { integration } = await params;
   const page = INTEGRATIONS[integration];
   return page
-    ? { title: page.title, description: page.metaDescription ?? page.intro, alternates: { canonical: `/integrations/${integration}` } }
+    ? {
+        title: { absolute: page.title.includes("MedicoreERP") ? page.title : `${page.title} | MedicoreERP` },
+        description: page.metaDescription ?? page.intro,
+        alternates: { canonical: `/integrations/${integration}` },
+      }
     : {};
 }
 
@@ -250,6 +279,7 @@ export default async function IntegrationPage({
 
   return (
     <>
+      {page.faqs?.length ? <JsonLd data={faqJsonLd(page.faqs)} /> : null}
       <section className="relative overflow-hidden border-b bg-aurora">
         <div className="bg-grid pointer-events-none absolute inset-0 opacity-60" />
         <div className="container-page relative grid items-center gap-10 py-16 lg:grid-cols-2">
@@ -260,7 +290,7 @@ export default async function IntegrationPage({
                 <HeroIcon className="h-6 w-6" />
               </span>
               <h1 className="font-heading text-4xl font-extrabold leading-tight tracking-tight text-heading sm:text-5xl">
-                {page.title}
+                {page.heading ?? page.title}
               </h1>
             </div>
             <p className="mt-5 text-xl font-semibold text-teal">{page.tagline}</p>
@@ -289,7 +319,7 @@ export default async function IntegrationPage({
           <Reveal delay={0.1}>
             <div className="overflow-hidden rounded-card border bg-card shadow-pop">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={page.image} alt={`${page.title} for MedicoreERP`} className="aspect-[4/3] w-full object-cover" />
+              <img src={page.image} alt={`${page.heading ?? page.title} for MedicoreERP`} className="aspect-[4/3] w-full object-cover" />
             </div>
           </Reveal>
         </div>
@@ -299,7 +329,7 @@ export default async function IntegrationPage({
         <SectionHeading
           center
           eyebrow="Capabilities"
-          title={`What ${page.title} includes`}
+          title={`What ${page.heading ?? page.title} includes`}
           subtitle="Designed around real hospital workflows, security requirements, and operational accountability."
           className="mb-14"
         />
@@ -377,8 +407,20 @@ export default async function IntegrationPage({
         </div>
       </Section>
 
+      {page.faqs?.length ? (
+        <Section muted>
+          <SectionHeading
+            center
+            eyebrow="Questions hospitals ask"
+            title="API integration FAQs"
+            className="mb-10"
+          />
+          <FAQ items={page.faqs} />
+        </Section>
+      ) : null}
+
       <CTABand
-        title={`See ${page.title} in action`}
+        title="See hospital API integrations in action"
         subtitle="Book a guided walkthrough using a workflow relevant to your hospital."
       />
     </>
