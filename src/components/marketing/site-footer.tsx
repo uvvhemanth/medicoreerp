@@ -15,6 +15,9 @@ const columns = [
       ["Appointments", "/product/appointments"],
       ["Billing & Invoices", "/product/billing-invoices"],
       ["Patient Reminders", "/product/patient-reminders"],
+      ["Analytics", "/product/analytics"],
+      ["ABDM interoperability", "/interoperability/abdm"],
+      ["DICOM imaging", "/interoperability/dicom"],
     ],
   },
   {

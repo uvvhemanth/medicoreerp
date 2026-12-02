@@ -7,6 +7,8 @@ import { USE_CASES } from "@/lib/content/use-cases";
 const DEFAULT_LASTMOD = new Date("2026-09-19T16:04:15+01:00");
 const BLOG_LASTMOD = new Date("2026-09-19T16:04:22+01:00");
 const LOCAL_LANDING_LASTMOD = new Date("2026-11-27T00:00:00+05:30");
+/** Pages Search Console has discovered but not crawled yet. */
+const NEEDS_CRAWL_LASTMOD = new Date("2026-12-02T00:00:00+05:30");
 
 /** Blog posts report the date their content was last substantively updated. */
 function blogLastMod(path: string) {
@@ -31,7 +33,7 @@ const ENTRIES: Entry[] = [
   { path: "/product/laboratory", priority: 0.8 },
   { path: "/product/radiology", priority: 0.8 },
   { path: "/product/supply-chain", priority: 0.8 },
-  { path: "/product/analytics", priority: 0.8 },
+  { path: "/product/analytics", priority: 0.8, lastModified: NEEDS_CRAWL_LASTMOD },
   { path: "/product/platform", priority: 0.8 },
   { path: "/product/pharmacy", priority: 0.8 },
   { path: "/product/billing-invoices", priority: 0.8 },
@@ -56,9 +58,9 @@ const ENTRIES: Entry[] = [
   { path: "/security/encryption", priority: 0.8 },
   { path: "/security/access-control", priority: 0.8 },
   { path: "/security/audit-trails", priority: 0.8 },
-  { path: "/security/data-residency", priority: 0.8 },
+  { path: "/security/data-residency", priority: 0.8, lastModified: NEEDS_CRAWL_LASTMOD },
   { path: "/security/compliance", priority: 0.8 },
-  { path: "/security/status", priority: 0.8 },
+  { path: "/security/status", priority: 0.8, lastModified: NEEDS_CRAWL_LASTMOD },
   { path: "/legal/privacy", priority: 0.8 },
   { path: "/legal/terms", priority: 0.8 },
   { path: "/legal/cookies", priority: 0.8 },
@@ -69,13 +71,13 @@ const ENTRIES: Entry[] = [
   { path: "/ai/ambient-scribe", priority: 0.8 },
   { path: "/ai/clinical-copilot", priority: 0.8 },
   { path: "/ai/autonomous-rcm", priority: 0.8 },
-  { path: "/ai/predictive-operations", priority: 0.8 },
-  { path: "/ai/nl-analytics", priority: 0.8 },
+  { path: "/ai/predictive-operations", priority: 0.8, lastModified: NEEDS_CRAWL_LASTMOD },
+  { path: "/ai/nl-analytics", priority: 0.8, lastModified: NEEDS_CRAWL_LASTMOD },
   { path: "/interoperability", priority: 1.0 },
   { path: "/interoperability/fhir", priority: 0.8 },
   { path: "/interoperability/hl7", priority: 0.8 },
-  { path: "/interoperability/dicom", priority: 0.8 },
-  { path: "/interoperability/abdm", priority: 0.8 },
+  { path: "/interoperability/dicom", priority: 0.8, lastModified: NEEDS_CRAWL_LASTMOD },
+  { path: "/interoperability/abdm", priority: 0.8, lastModified: NEEDS_CRAWL_LASTMOD },
   { path: "/interoperability/migration", priority: 0.8 },
   { path: "/resources", priority: 1.0 },
   { path: "/resources/blog/electronic-medical-records-guide", priority: 0.7, lastModified: blogLastMod("/resources/blog/electronic-medical-records-guide") },
