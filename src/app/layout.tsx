@@ -33,6 +33,10 @@ export const metadata: Metadata = {
   description:
     "Hospital management system in Hyderabad for EMR, OPD, IPD, billing, pharmacy, lab and inventory. Clinics go live in weeks. Book a free demo.",
   keywords: [
+    "MedicoreERP",
+    "medicoreerp",
+    "Medicore ERP",
+    "medicoreerp.com",
     "best hospital management system in Hyderabad",
     "hospital management system Hyderabad",
     "HIS software Hyderabad",

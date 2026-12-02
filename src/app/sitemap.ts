@@ -52,7 +52,7 @@ const ENTRIES: Entry[] = [
   { path: "/clinic-management-software-telangana", priority: 0.9, lastModified: LOCAL_LANDING_LASTMOD },
   { path: "/abdm-hospital-management-software", priority: 0.9, lastModified: LOCAL_LANDING_LASTMOD },
   { path: "/resources/blog", priority: 0.8 },
-  { path: "/company/about", priority: 0.8 },
+  { path: "/company/about", priority: 0.9, lastModified: NEEDS_CRAWL_LASTMOD },
   { path: "/contact", priority: 1.0 },
   { path: "/security", priority: 1.0 },
   { path: "/security/encryption", priority: 0.8 },

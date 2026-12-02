@@ -3097,19 +3097,23 @@ export const HOME_STATS = [
 export const HOME_FAQS = [
   {
     q: "What is MedicoreERP?",
-    a: "MedicoreERP is hospital management software from Hyderabad for EMR, OPD, IPD, billing, pharmacy, laboratory, radiology and inventory on one platform.",
+    a: "MedicoreERP (also written medicoreerp or Medicore ERP) is the brand name of our hospital management software from Hyderabad — EMR, OPD, IPD, billing, pharmacy, laboratory, radiology and inventory on one platform at medicoreerp.com.",
+  },
+  {
+    q: "Is MedicoreERP the same as “medico ERP”?",
+    a: "No. “Medico ERP” is a generic search phrase. MedicoreERP is our company and product brand (medicoreerp.com), built in Madhapur, Hyderabad for hospitals and clinics in India.",
   },
   {
     q: "Is MedicoreERP a good hospital management system in Hyderabad?",
-    a: "Yes. The product team is based in Madhapur, Hyderabad, and implements HIS for clinics and hospitals across Telangana and India, with demos on phone or WhatsApp.",
+    a: "Yes. The MedicoreERP product team is based in Madhapur, Hyderabad, and implements HIS for clinics and hospitals across Telangana and India, with demos on phone or WhatsApp.",
   },
   {
     q: "How long does a hospital go live?",
     a: "Clinics typically go live in 2–3 weeks and hospitals in 6–10 weeks, depending on modules and data migration.",
   },
   {
-    q: "How do we book a demo?",
-    a: "Use the demo form on this site or WhatsApp +91 99664 11913. A 30-minute walkthrough covers the modules your hospital needs.",
+    q: "How do we book a demo of MedicoreERP?",
+    a: "Use the demo form on medicoreerp.com or WhatsApp +91 99664 11913. A 30-minute walkthrough covers the modules your hospital needs.",
   },
 ];
 

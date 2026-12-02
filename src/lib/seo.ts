@@ -40,7 +40,16 @@ export const OFFICE_ADDRESS = `${ORG_PROFILE.address.streetAddress}, ${ORG_PROFI
  * Other ways people write the brand. Google uses WebSite/Organization
  * alternateName to recognise brand searches such as "medicore erp".
  */
-export const BRAND_ALTERNATE_NAMES = ["MediCoreERP", "Medicore ERP", "MediCore ERP", "medicoreerp"];
+export const BRAND_ALTERNATE_NAMES = [
+  "MediCoreERP",
+  "Medicore ERP",
+  "MediCore ERP",
+  "medicoreerp",
+  "Medicoreerp",
+  "MEDICOREERP",
+  "medicore-erp",
+  "www.medicoreerp.com",
+];
 
 /** Office map pin, from the location shared by the owner (Madhapur, Hyderabad). */
 export const OFFICE_GEO = { latitude: 17.445256, longitude: 78.391354 };
@@ -92,7 +101,7 @@ export function siteGraphJsonLd() {
         ...(orgAddress() ? { address: orgAddress(), location: orgLocation() } : {}),
         sameAs: [...SOCIAL_PROFILES.map((p) => p.url), OFFICE_MAP_URL],
         description:
-          "MedicoreERP provides integrated hospital management and hospital information system software for hospitals, clinics, and healthcare organizations.",
+          "MedicoreERP (medicoreerp.com) is the Hyderabad-based hospital management system and medical ERP brand for hospitals, clinics, diagnostic labs and pharmacies in India — not a generic “medico ERP” category.",
         email: "info@medicoreerp.com",
         telephone: "+91 99664 11913",
         contactPoint: {
@@ -129,13 +138,16 @@ export function siteGraphJsonLd() {
         "@type": "SoftwareApplication",
         "@id": `${origin}#software`,
         name: SITE_NAME,
+        alternateName: BRAND_ALTERNATE_NAMES,
         url: origin,
         description:
-          "An integrated hospital management system and hospital information system designed to support clinical, administrative, diagnostic, pharmacy, billing, and financial workflows.",
+          "MedicoreERP is an integrated hospital management system (HMS/HIS) and medical ERP from Hyderabad for clinical, administrative, diagnostic, pharmacy, billing and financial workflows in India.",
         applicationCategory: "BusinessApplication",
         applicationSubCategory: "Hospital Management System",
         operatingSystem: "Web-based",
+        brand: { "@type": "Brand", name: SITE_NAME, alternateName: BRAND_ALTERNATE_NAMES },
         publisher: { "@id": `${origin}#organization` },
+        provider: { "@id": `${origin}#organization` },
         featureList: [
           "Patient registration and management",
           "Appointment scheduling and patient queues",
