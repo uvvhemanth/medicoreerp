@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/content/marketing";
 
-const ALLOW_ALL = {
+const ALLOW_ALL: { allow: string; disallow: string[] } = {
   allow: "/",
   disallow: ["/admin", "/opengraph-image"],
-} as const;
+};
 
 export default function robots(): MetadataRoute.Robots {
   return {
